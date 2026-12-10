@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for چهارمغز (CharMaghz), a general-purpose digital library.">
+  <meta name="theme-color" content="#1A5E1F">
+  <title>Privacy Policy | چهارمغز CharMaghz</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #1a5e1f;
+      --green-soft: #eaf3eb;
+      --ink: #202923;
+      --muted: #58645b;
+      --line: #dce5dd;
+      --paper: #fff;
+      --background: #f4f7f4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+    header {
+      padding: 42px 20px 30px;
+      color: white;
+      background: var(--green);
+    }
+    .header-inner, main, footer { width: min(100% - 32px, 850px); margin-inline: auto; }
+    .brand { margin: 0 0 6px; font-size: 15px; opacity: .88; }
+    h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); line-height: 1.25; }
+    .updated { margin: 12px 0 0; opacity: .9; }
+    main { padding-block: 28px 44px; }
+    .intro, article {
+      padding: 22px clamp(18px, 4vw, 30px);
+      margin-bottom: 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--paper);
+      box-shadow: 0 3px 14px rgb(27 55 32 / 4%);
+    }
+    h2 { margin: 0 0 10px; color: var(--green); font-size: 21px; line-height: 1.4; }
+    p { margin: 8px 0; }
+    ul { padding-inline-start: 24px; }
+    li { padding-inline-start: 4px; margin-block: 8px; }
+    a { color: var(--green); overflow-wrap: anywhere; }
+    .language-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .language-nav a {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      text-decoration: none;
+      font-weight: 650;
+    }
+    .fa { direction: rtl; text-align: right; font-family: Tahoma, "Noto Naskh Arabic", "Segoe UI", sans-serif; }
+    .fa ul { padding-inline-start: 0; padding-inline-end: 24px; }
+    .fa li { padding-inline-start: 0; padding-inline-end: 4px; }
+    footer { padding: 0 0 28px; color: var(--muted); font-size: 14px; text-align: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <p class="brand">چهارمغز · CharMaghz</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 10, 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <nav class="language-nav" aria-label="Choose language">
+      <a href="#english">English</a>
+      <a href="#dari" lang="fa" dir="rtl">دری</a>
+    </nav>
+
+    <div id="english" lang="en">
+      <section class="intro">
+        <p>This policy describes how the چهارمغز (CharMaghz) mobile application handles information. The app is operated by the CharMaghz project owner. For privacy questions or requests, contact <a href="mailto:saboorbahawi@gmail.com">saboorbahawi@gmail.com</a>.</p>
+      </section>
+
+      <article>
+        <h2>Information we handle</h2>
+        <ul>
+          <li><strong>Account information:</strong> If you create an account or sign in, Firebase Authentication processes your email address, Firebase user ID, authentication details, and the profile name and profile photo URL supplied by you or by Google Sign-In. We use this information to sign you in, show your profile, manage your submitted books, and administer the service.</li>
+          <li><strong>Books you submit:</strong> We process book title, author, description, language, categories, publisher display name, and the text and chapter contents extracted from a DOCX file or entered in the app. The original DOCX file is parsed on your device; the app sends the extracted text and book details to Firebase, not the original DOCX file.</li>
+          <li><strong>Public library content:</strong> A submission is visible to administrators for review. When approved, its book details, chapters, and publisher display name become available to the public. If your account has no display name, the app may use your email address as the publisher name. Your Firebase user ID is retained with the record to support book ownership and administration.</li>
+          <li><strong>Reading data and preferences:</strong> Reading progress, favorites, passage bookmarks, recent books, study streaks, downloaded book content, and display preferences are stored in app storage on your device. The current app does not sync these reading records between devices. Older server-side bookmark or progress records, if present, are removed when you delete your account.</li>
+          <li><strong>Download counts:</strong> The app records an aggregate counter for each approved book when someone downloads it. The counter is not associated with the reader's account by the app.</li>
+          <li><strong>Support requests:</strong> If you email us, we receive the email address and any information you include in your message.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>How information is used and shared</h2>
+        <p>We use information to provide sign-in, maintain user profiles, review and publish books, support reading features, count book downloads, protect and administer the service, and respond to support requests.</p>
+        <p>Firebase Authentication and Realtime Database, provided by Google, process account and cloud library data on our behalf. Google Sign-In processes information needed to authenticate you when you choose that option. These providers handle information under their own privacy terms. We do not currently use the app to serve ads or run a separate analytics or advertising-tracking service.</p>
+        <p>Approved books and their publisher display names are shared publicly in the library. We do not sell personal information. We may disclose information if required by law or to address security abuse, protect users, or enforce our rights.</p>
+      </article>
+
+      <article>
+        <h2>Storage and security</h2>
+        <p>Cloud account and library information is stored using Firebase services. Firebase Authentication manages credentials; the app does not receive or store your account password in readable form. Firebase access rules restrict private records to the signed-in account and limit book management to the publisher or an administrator. Data sent between the app and Firebase uses HTTPS. No method of storage or transmission can be guaranteed completely secure.</p>
+        <p>Some reading data and downloaded book text are kept locally in app storage. They may remain on your device after account deletion until removed from the device or the app is uninstalled. Do not submit material you do not have the right to publish.</p>
+      </article>
+
+      <article>
+        <h2>Retention and account deletion</h2>
+        <p>You can request account deletion from <strong>Profile → Account Settings → Delete Account</strong>. The app deletes the Firebase Authentication account and associated private server-side bookmarks and reading progress, and clears local favorites, bookmarks, reading progress, recent history, and study streak data.</p>
+        <p>To preserve the public library, books and chapters you have published remain after account deletion, together with their existing publisher attribution and ownership record. This information stays in the library unless an administrator removes it or we are legally required to remove it. Locally downloaded book text and app preferences may also remain on your device as described above. Contact us at the address below if you need help with a deletion request or a published book.</p>
+      </article>
+
+      <article>
+        <h2>Children</h2>
+        <p>CharMaghz is a general-purpose reading library and is not designed to collect personal information from children. A parent or guardian who believes a child has provided account information can contact us to request review and deletion, subject to the published-book retention described above.</p>
+      </article>
+
+      <article>
+        <h2>Changes to this policy</h2>
+        <p>We may update this policy when the app's features or data practices change. The effective date above indicates the latest revision. Material changes will be reflected in the policy made available with the app.</p>
+      </article>
+
+      <article>
+        <h2>Privacy contact</h2>
+        <p><strong>CharMaghz</strong><br>Email: <a href="mailto:saboorbahawi@gmail.com">saboorbahawi@gmail.com</a></p>
+      </article>
+    </div>
+
+    <div id="dari" class="fa" lang="fa-AF" dir="rtl">
+      <section class="intro">
+        <h2>پالیسی محرمیت چهارمغز</h2>
+        <p>این پالیسی توضیح می‌دهد که برنامهٔ موبایلی چهارمغز چگونه معلومات را دریافت و استفاده می‌کند. برای پرسش‌ها یا درخواست‌های مربوط به محرمیت، به <a href="mailto:saboorbahawi@gmail.com">saboorbahawi@gmail.com</a> ایمیل بفرستید.</p>
+      </section>
+
+      <article>
+        <h2>معلوماتی که استفاده می‌کنیم</h2>
+        <ul>
+          <li><strong>معلومات حساب:</strong> هنگام ساختن حساب یا ورود، Firebase Authentication نشانی ایمیل، شناسهٔ کاربر در Firebase، معلومات ورود، و نام نمایشی و پیوند عکس پروفایل را که شما یا Google Sign-In فراهم می‌کند، پردازش می‌کند. این معلومات برای ورود، نمایش پروفایل، مدیریت کتاب‌های ارسالی و ادارهٔ برنامه استفاده می‌شود.</li>
+          <li><strong>کتاب‌های ارسالی شما:</strong> عنوان، نویسنده، توضیحات، زبان، دسته‌بندی، نام ناشر و متن فصل‌ها پردازش می‌شود. فایل DOCX در دستگاه شما خوانده و متن آن استخراج می‌شود؛ برنامه متن استخراج‌شده و معلومات کتاب را به Firebase می‌فرستد، نه فایل اصلی DOCX.</li>
+          <li><strong>محتوای عمومی کتابخانه:</strong> مدیران می‌توانند کتاب ارسالی را برای بررسی ببینند. پس از تأیید، معلومات کتاب، فصل‌ها و نام ناشر برای همهٔ کاربران قابل دیدن می‌شود. اگر حساب شما نام نمایشی نداشته باشد، ممکن است ایمیل شما به‌عنوان نام ناشر استفاده شود. شناسهٔ کاربری Firebase نیز برای مدیریت مالکیت و ادارهٔ کتاب حفظ می‌شود.</li>
+          <li><strong>معلومات مطالعه و تنظیمات:</strong> پیشرفت مطالعه، کتاب‌های دلخواه، نشانه‌های متن، کتاب‌های اخیر، روزهای مطالعه، متن کتاب‌های دانلودشده و تنظیمات نمایش در حافظهٔ برنامه روی دستگاه ذخیره می‌شود. نسخهٔ فعلی برنامه این معلومات را میان دستگاه‌ها همگام نمی‌سازد. معلومات قدیمی نشانه یا پیشرفت مطالعه در سرور، اگر موجود باشد، هنگام حذف حساب پاک می‌شود.</li>
+          <li><strong>شمارندهٔ دانلود:</strong> برنامه برای هر کتاب تأییدشده یک شمارندهٔ مجموعی دانلود نگه می‌دارد. برنامه این شمارنده را به حساب خواننده پیوند نمی‌دهد.</li>
+          <li><strong>درخواست پشتیبانی:</strong> اگر به ما ایمیل بفرستید، نشانی ایمیل و معلوماتی را که در پیام می‌نویسید دریافت می‌کنیم.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>استفاده و شریک‌سازی معلومات</h2>
+        <p>از معلومات برای فراهم‌کردن ورود، مدیریت پروفایل و کتاب‌ها، بررسی و نشر کتاب، امکانات مطالعه، شمارش دانلودها، امنیت و ادارهٔ برنامه و پاسخ‌دادن به درخواست‌های پشتیبانی استفاده می‌کنیم.</p>
+        <p>Firebase Authentication و Realtime Database که خدمات Google هستند، معلومات حساب و کتابخانهٔ آنلاین را از طرف ما پردازش می‌کنند. اگر Google Sign-In را انتخاب کنید، Google معلومات لازم برای تأیید هویت را پردازش می‌کند. این خدمات تابع پالیسی‌های محرمیت خودشان هستند. در حال حاضر برنامه برای نمایش تبلیغات یا ردیابی تبلیغاتی و تحلیل جداگانه استفاده نمی‌شود.</p>
+        <p>کتاب‌های تأییدشده و نام ناشر آن‌ها به‌صورت عمومی در کتابخانه نمایش داده می‌شوند. ما معلومات شخصی را نمی‌فروشیم. در صورت الزام قانونی یا برای رسیدگی به سوءاستفادهٔ امنیتی، محافظت از کاربران یا اجرای حقوق خود ممکن است معلومات را افشا کنیم.</p>
+      </article>
+
+      <article>
+        <h2>نگهداری و امنیت</h2>
+        <p>معلومات حساب و کتابخانهٔ آنلاین با خدمات Firebase نگهداری می‌شود. Firebase Authentication معلومات ورود را مدیریت می‌کند؛ برنامه رمز عبور شما را به شکل قابل خواندن دریافت یا ذخیره نمی‌کند. قواعد دسترسی Firebase، معلومات خصوصی را به حساب واردشده محدود می‌کند و مدیریت کتاب را به ناشر یا مدیر مجاز می‌سازد. معلومات هنگام انتقال به Firebase از HTTPS استفاده می‌کند. هیچ روش ذخیره یا انتقال معلومات امنیت کامل را تضمین نمی‌کند.</p>
+        <p>بعضی معلومات مطالعه و متن کتاب‌های دانلودشده در حافظهٔ برنامه روی دستگاه باقی می‌ماند. این معلومات ممکن است پس از حذف حساب نیز تا زمان پاک‌کردن برنامه یا حذف آن از دستگاه باقی بماند. فقط مطالبی را ارسال کنید که حق نشر آن را دارید.</p>
+      </article>
+
+      <article>
+        <h2>مدت نگهداری و حذف حساب</h2>
+        <p>از مسیر <strong>پروفایل ← تنظیمات حساب ← حذف حساب</strong> می‌توانید درخواست حذف حساب کنید. برنامه حساب Firebase Authentication و نشانه‌ها و پیشرفت مطالعهٔ خصوصی ذخیره‌شده در سرور را حذف می‌کند و کتاب‌های دلخواه، نشانه‌ها، پیشرفت مطالعه، سابقهٔ اخیر و روزهای مطالعه را از حافظهٔ برنامه پاک می‌سازد.</p>
+        <p>برای حفظ کتابخانهٔ عمومی، کتاب‌ها و فصل‌هایی که نشر کرده‌اید پس از حذف حساب باقی می‌مانند؛ نام ناشر و سابقهٔ مالکیت موجود نیز حفظ می‌شود. این معلومات تا زمانی در کتابخانه می‌ماند که مدیر آن را حذف کند یا قانون حذف آن را لازم بداند. متن دانلودشدهٔ کتاب و تنظیمات برنامه نیز ممکن است مطابق توضیحات بالا در دستگاه شما بماند. برای کمک دربارهٔ حذف حساب یا کتاب نشرشده با ایمیل زیر تماس بگیرید.</p>
+      </article>
+
+      <article>
+        <h2>کودکان</h2>
+        <p>چهارمغز یک کتابخانهٔ عمومی برای مطالعه است و برای جمع‌آوری معلومات شخصی کودکان طراحی نشده است. اگر پدر، مادر یا سرپرست فکر می‌کند کودک معلومات حساب خود را فراهم کرده، می‌تواند برای بررسی و درخواست حذف با ما تماس بگیرد؛ حفظ کتاب‌های نشرشده که در بالا توضیح شد نیز تطبیق می‌شود.</p>
+      </article>
+
+      <article>
+        <h2>تغییرات پالیسی</h2>
+        <p>اگر امکانات یا روش‌های استفاده از معلومات تغییر کند، این پالیسی را به‌روز می‌کنیم. تاریخ اجرا در بالا زمان آخرین بازنگری را نشان می‌دهد. تغییرات مهم در نسخه‌ای که همراه برنامه ارائه می‌شود درج خواهد شد.</p>
+      </article>
+
+      <article>
+        <h2>تماس محرمیت</h2>
+        <p><strong>چهارمغز (CharMaghz)</strong><br>ایمیل: <a href="mailto:saboorbahawi@gmail.com">saboorbahawi@gmail.com</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer>© CharMaghz · Privacy Policy</footer>
+</body>
+</html>
